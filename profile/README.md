@@ -37,7 +37,7 @@ UtiliLabs is an open-source project group building practical libraries and tools
 | **[Java Crypto Kit (JCK)](https://github.com/UtiliLabs/java-crypto-kit)** | Cryptography & Security | Java 애플리케이션의 암호화, 인증, 키 관리 및 보안 기능을 위한 범용 라이브러리 |
 | **[Java Privacy Kit (JPK)](https://github.com/UtiliLabs/java-privacy-kit)** | Privacy & Data Protection | 개인정보 및 보호정보의 탐지·분류·보호를 위한 Java 도구 |
 | **[Java Application Analyzer (JAA)](https://github.com/UtiliLabs/java-application-analyzer)** | Application Analysis | Java 소스 기반 애플리케이션 분석, 보안 점검 및 업무용 리포트 생성 도구 |
-| **Java SQL Migration Kit (JSM)** | SQL Migration | Oracle, PostgreSQL, MySQL, MariaDB, SQL Server, Tibero 간 SQL 의미 기반 변환 및 프로젝트 일괄 마이그레이션을 목표로 하는 도구 |
+| **[Java SQL Migration Kit (JSM)](https://github.com/UtiliLabs/java-sql-migration-kit)** | SQL Migration | Oracle, PostgreSQL, MySQL, MariaDB, SQL Server, Tibero 간 SQL 의미 기반 변환 및 프로젝트 일괄 마이그레이션을 목표로 하는 도구 |
 
 각 제품의 소개는 제품이 지향하는 역할을 나타냅니다. 실제 지원 기능과 사용 방법은 해당 저장소의 문서를 확인해 주세요.
 
