@@ -38,7 +38,7 @@ UtiliLabs is an open-source project group building practical libraries and tools
 | **[Java Privacy Kit (JPK)](https://github.com/UtiliLabs/java-privacy-kit)** | Privacy & Data Protection | 개인정보 및 보호정보의 탐지·분류·보호를 위한 Java 도구 |
 | **[Java Application Analyzer (JAA)](https://github.com/UtiliLabs/java-application-analyzer)** | Application Analysis | Java 소스 기반 애플리케이션 분석, 보안 점검 및 업무용 리포트 생성 도구 |
 | **[Java SQL Migration Kit (JSM)](https://github.com/UtiliLabs/java-sql-migration-kit)** | SQL Migration | Oracle, PostgreSQL, MySQL, MariaDB, SQL Server, Tibero 간 SQL 의미 기반 변환 및 프로젝트 일괄 마이그레이션을 목표로 하는 도구 |
-| **[Java API Gateway (JAG)](https://github.com/UtiliLabs/java-api-gateway)** | API Gateway & Integration | 기업 내외부 API의 연계·라우팅·보안·요청 및 응답 변환과 통합 운영 관리를 목표로 하는 Java 게이트웨이 |
+| **[Java API Gateway (JAG)](https://github.com/UtiliLabs/java-api-gateway)** | API Gateway & Integration | API 연계·라우팅·보안·요청 및 응답 변환, 트래픽 제어·장애 보호·거래 추적 및 관리자 UI 기반 통합 운영을 목표로 하며, 향후 TCP 전문 연계까지 확장을 지향하는 Java 게이트웨이 |
 
 각 제품의 소개는 제품이 지향하는 역할을 나타냅니다. 실제 지원 기능과 사용 방법은 해당 저장소의 문서를 확인해 주세요.
 
