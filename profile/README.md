@@ -20,7 +20,7 @@ Open Source · Developer Experience · Security · Reliability
 
 **UtiliLabs**는 개발자와 운영자가 실무에서 마주하는 복잡성과 반복 작업을 줄이기 위해 오픈소스 소프트웨어를 개발하는 프로젝트 그룹입니다.
 
-보안, 데이터 보호, 애플리케이션 분석, SQL 마이그레이션, 데이터 처리 및 운영 등 실무에 필요한 영역을 중심으로 누구나 쉽게 도입하고 활용할 수 있는 라이브러리와 도구를 만들고자 합니다. 특정 환경이나 기술에 불필요하게 종속되지 않고, 기존 시스템에서도 활용할 수 있는 제품을 지향합니다.
+보안, 데이터 보호, 애플리케이션 분석, SQL 마이그레이션, API 연계 및 운영, 데이터 처리 등 실무에 필요한 영역을 중심으로 누구나 쉽게 도입하고 활용할 수 있는 라이브러리와 도구를 만들고자 합니다. 특정 환경이나 기술에 불필요하게 종속되지 않고, 기존 시스템에서도 활용할 수 있는 제품을 지향합니다.
 
 이미 검증된 기술은 적극 활용하고, 실제 업무에 적용하는 과정에서 발생하는 불편함을 줄이는 데 집중합니다. 기능의 수보다 사용자가 필요한 순간에 쉽게 활용할 수 있는지, 그리고 믿고 사용할 수 있는지를 중요하게 생각합니다.
 
@@ -38,6 +38,7 @@ UtiliLabs is an open-source project group building practical libraries and tools
 | **[Java Privacy Kit (JPK)](https://github.com/UtiliLabs/java-privacy-kit)** | Privacy & Data Protection | 개인정보 및 보호정보의 탐지·분류·보호를 위한 Java 도구 |
 | **[Java Application Analyzer (JAA)](https://github.com/UtiliLabs/java-application-analyzer)** | Application Analysis | Java 소스 기반 애플리케이션 분석, 보안 점검 및 업무용 리포트 생성 도구 |
 | **[Java SQL Migration Kit (JSM)](https://github.com/UtiliLabs/java-sql-migration-kit)** | SQL Migration | Oracle, PostgreSQL, MySQL, MariaDB, SQL Server, Tibero 간 SQL 의미 기반 변환 및 프로젝트 일괄 마이그레이션을 목표로 하는 도구 |
+| **[Java API Gateway (JAG)](https://github.com/UtiliLabs/java-api-gateway)** | API Gateway & Integration | 기업 내외부 API의 연계·라우팅·보안·요청 및 응답 변환과 통합 운영 관리를 목표로 하는 Java 게이트웨이 |
 
 각 제품의 소개는 제품이 지향하는 역할을 나타냅니다. 실제 지원 기능과 사용 방법은 해당 저장소의 문서를 확인해 주세요.
 
